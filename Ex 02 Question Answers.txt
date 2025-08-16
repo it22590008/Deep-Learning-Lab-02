@@ -1,0 +1,8 @@
+1. What happens when the number of hidden nodes increase?
+
+When the number of hidden nodes increases, the model can learn more complex patterns in the data. The accuracy usually improves at first, but if we add too many nodes, the model may overfit and the accuracy on new data may not improve much.
+
+
+2. Can you explain the pattern of the accuracy when the hidden nodes increase? 
+
+At first, as the number of hidden nodes increases, the accuracy improves because the model can learn more features. After a certain point, adding more nodes doesn’t help much and may cause overfitting, so the accuracy stops improving or can even slightly decrease.
